@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">himanshu@workstation — cargo freighter in deep space</title>
+  <desc id="desc">An animated space scene with parallax star streaks, a ringed purple planet, a cargo freighter carrying api, redis, db and worker containers, and terminal boot lines.</desc>
+  <defs>
+    <clipPath id="card">
+      <rect x="0" y="0" width="900" height="300" rx="18"/>
+    </clipPath>
+    <radialGradient id="nebula" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#251d4d" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#05070f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planetFill" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#5d4c9e"/>
+      <stop offset="55%" stop-color="#3b2f6b"/>
+      <stop offset="100%" stop-color="#221b43"/>
+    </radialGradient>
+    <linearGradient id="hullFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9aa5b8"/>
+      <stop offset="55%" stop-color="#6d788d"/>
+      <stop offset="100%" stop-color="#454f63"/>
+    </linearGradient>
+    <linearGradient id="cockpitFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b4bfd0"/>
+      <stop offset="100%" stop-color="#677286"/>
+    </linearGradient>
+    <radialGradient id="thrusterGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .star-slow{animation:fly 11s linear infinite}
+      .star-mid{animation:fly 6s linear infinite}
+      .star-fast{animation:fly 3s linear infinite}
+      @keyframes fly{
+        from{transform:translateX(var(--start))}
+        to{transform:translateX(var(--end))}
+      }
+      .ship{animation:bob 4s ease-in-out infinite}
+      @keyframes bob{
+        0%,100%{transform:translateY(0)}
+        50%{transform:translateY(-7px)}
+      }
+      .flame{animation:flicker .24s steps(2,end) infinite;transform-origin:238px 187px}
+      @keyframes flicker{
+        0%{opacity:1;transform:scaleX(1)}
+        50%{opacity:.62;transform:scaleX(.82)}
+        100%{opacity:.92;transform:scaleX(1.08)}
+      }
+      .term{font-family:"JetBrains Mono","Fira Code",ui-monospace,SFMono-Regular,Consolas,monospace;font-size:15px;fill:#4ade80}
+      .line-1{animation:show1 10s linear infinite}
+      .line-2{animation:show2 10s linear infinite}
+      .line-3{animation:show3 10s linear infinite}
+      @keyframes show1{
+        0%,3%{opacity:0}
+        6%,96%{opacity:1}
+        99%,100%{opacity:0}
+      }
+      @keyframes show2{
+        0%,20%{opacity:0}
+        23%,96%{opacity:1}
+        99%,100%{opacity:0}
+      }
+      @keyframes show3{
+        0%,37%{opacity:0}
+        40%,96%{opacity:1}
+        99%,100%{opacity:0}
+      }
+      .term-cursor{animation:show3 10s linear infinite,blink 1s steps(1,end) infinite}
+      @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+      .tagline{font-family:"Inter",system-ui,-apple-system,Segoe UI,sans-serif;font-size:16px;font-weight:500;fill:#ffffff}
+      .box-label{font-family:"JetBrains Mono","Fira Code",ui-monospace,Consolas,monospace;font-size:12px;font-weight:700;fill:#ffffff;text-anchor:middle}
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect x="0" y="0" width="900" height="300" fill="#05070f"/>
+    <ellipse cx="450" cy="150" rx="380" ry="150" fill="url(#nebula)"/>
+    <ellipse cx="790" cy="68" rx="160" ry="100" fill="url(#nebula)" opacity="0.8"/>
+
+    <g id="stars">
+    <!-- slow -->
+    <line class="star-slow" x1="246.1" y1="188.5" x2="251.2" y2="188.5" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.41" style="--start:659.0px;--end:-251.2px;animation-delay:-2.46s"/>
+    <line class="star-slow" x1="83.8" y1="175.0" x2="89.0" y2="175.0" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.38" style="--start:821.3px;--end:-89.0px;animation-delay:-2.56s"/>
+    <line class="star-slow" x1="374.0" y1="209.6" x2="382.5" y2="209.6" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.33" style="--start:534.5px;--end:-382.5px;animation-delay:-4.94s"/>
+    <line class="star-slow" x1="377.9" y1="221.4" x2="383.7" y2="221.4" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.32" style="--start:527.9px;--end:-383.7px;animation-delay:-3.06s"/>
+    <line class="star-slow" x1="320.6" y1="40.2" x2="327.5" y2="40.2" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.32" style="--start:586.3px;--end:-327.5px;animation-delay:-3.78s"/>
+    <line class="star-slow" x1="868.3" y1="213.4" x2="876.0" y2="213.4" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.37" style="--start:39.4px;--end:-876.0px;animation-delay:-4.16s"/>
+    <line class="star-slow" x1="40.9" y1="171.3" x2="49.4" y2="171.3" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.33" style="--start:867.7px;--end:-49.4px;animation-delay:-2.51s"/>
+    <line class="star-slow" x1="338.6" y1="248.1" x2="347.9" y2="248.1" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.42" style="--start:570.8px;--end:-347.9px;animation-delay:-4.99s"/>
+    <line class="star-slow" x1="238.7" y1="114.2" x2="244.7" y2="114.2" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.39" style="--start:667.4px;--end:-244.7px;animation-delay:-10.30s"/>
+    <line class="star-slow" x1="413.2" y1="159.4" x2="419.4" y2="159.4" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.44" style="--start:493.1px;--end:-419.4px;animation-delay:-2.97s"/>
+    <line class="star-slow" x1="691.2" y1="201.0" x2="700.5" y2="201.0" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.29" style="--start:218.0px;--end:-700.5px;animation-delay:-2.52s"/>
+    <line class="star-slow" x1="817.0" y1="122.7" x2="822.3" y2="122.7" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.40" style="--start:88.4px;--end:-822.3px;animation-delay:-6.24s"/>
+    <line class="star-slow" x1="816.7" y1="192.9" x2="823.7" y2="192.9" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.33" style="--start:90.3px;--end:-823.7px;animation-delay:-5.05s"/>
+    <line class="star-slow" x1="666.6" y1="217.6" x2="674.3" y2="217.6" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.38" style="--start:241.1px;--end:-674.3px;animation-delay:-4.71s"/>
+    <line class="star-slow" x1="453.5" y1="72.5" x2="463.5" y2="72.5" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.29" style="--start:456.5px;--end:-463.5px;animation-delay:-1.00s"/>
+    <line class="star-slow" x1="608.5" y1="54.2" x2="614.3" y2="54.2" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.35" style="--start:297.3px;--end:-614.3px;animation-delay:-6.56s"/>
+    <line class="star-slow" x1="766.2" y1="158.0" x2="776.1" y2="158.0" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.40" style="--start:143.6px;--end:-776.1px;animation-delay:-0.13s"/>
+    <line class="star-slow" x1="262.2" y1="224.1" x2="268.9" y2="224.1" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.28" style="--start:644.5px;--end:-268.9px;animation-delay:-1.74s"/>
+    <line class="star-slow" x1="452.4" y1="280.2" x2="461.3" y2="280.2" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.39" style="--start:456.4px;--end:-461.3px;animation-delay:-1.17s"/>
+    <line class="star-slow" x1="480.7" y1="54.2" x2="489.5" y2="54.2" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.37" style="--start:428.1px;--end:-489.5px;animation-delay:-8.56s"/>
+    <line class="star-slow" x1="99.8" y1="177.3" x2="107.3" y2="177.3" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.45" style="--start:807.6px;--end:-107.3px;animation-delay:-3.99s"/>
+    <line class="star-slow" x1="507.1" y1="78.1" x2="513.3" y2="78.1" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.40" style="--start:399.1px;--end:-513.3px;animation-delay:-0.87s"/>
+    <line class="star-slow" x1="112.2" y1="281.9" x2="119.9" y2="281.9" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.44" style="--start:795.4px;--end:-119.9px;animation-delay:-7.26s"/>
+    <line class="star-slow" x1="376.9" y1="85.2" x2="386.2" y2="85.2" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.37" style="--start:532.5px;--end:-386.2px;animation-delay:-2.33s"/>
+    <line class="star-slow" x1="599.8" y1="208.8" x2="606.8" y2="208.8" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.43" style="--start:307.2px;--end:-606.8px;animation-delay:-4.11s"/>
+    <line class="star-slow" x1="302.2" y1="45.4" x2="308.3" y2="45.4" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.32" style="--start:603.9px;--end:-308.3px;animation-delay:-6.47s"/>
+    <line class="star-slow" x1="52.5" y1="14.0" x2="61.0" y2="14.0" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.29" style="--start:856.1px;--end:-61.0px;animation-delay:-0.74s"/>
+    <line class="star-slow" x1="597.9" y1="31.6" x2="604.1" y2="31.6" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.30" style="--start:308.3px;--end:-604.1px;animation-delay:-2.36s"/>
+    <line class="star-slow" x1="363.4" y1="79.1" x2="370.7" y2="79.1" stroke="#c6d4f5" stroke-width="0.8" stroke-opacity="0.39" style="--start:544.0px;--end:-370.7px;animation-delay:-1.04s"/>
+    <line class="star-slow" x1="650.8" y1="128.9" x2="658.2" y2="128.9" stroke="#a8bbe8" stroke-width="0.8" stroke-opacity="0.45" style="--start:256.5px;--end:-658.2px;animation-delay:-7.41s"/>
+    <!-- mid -->
+    <line class="star-mid" x1="707.6" y1="28.7" x2="723.7" y2="28.7" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.54" style="--start:208.5px;--end:-723.7px;animation-delay:-0.66s"/>
+    <line class="star-mid" x1="410.7" y1="50.7" x2="423.0" y2="50.7" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.52" style="--start:501.6px;--end:-423.0px;animation-delay:-5.25s"/>
+    <line class="star-mid" x1="737.4" y1="26.0" x2="755.4" y2="26.0" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.70" style="--start:180.6px;--end:-755.4px;animation-delay:-5.81s"/>
+    <line class="star-mid" x1="189.3" y1="57.9" x2="203.7" y2="57.9" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.51" style="--start:725.1px;--end:-203.7px;animation-delay:-2.41s"/>
+    <line class="star-mid" x1="821.1" y1="12.6" x2="834.9" y2="12.6" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.56" style="--start:92.6px;--end:-834.9px;animation-delay:-4.71s"/>
+    <line class="star-mid" x1="859.2" y1="54.7" x2="872.2" y2="54.7" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.62" style="--start:53.9px;--end:-872.2px;animation-delay:-3.48s"/>
+    <line class="star-mid" x1="445.0" y1="27.8" x2="460.1" y2="27.8" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.53" style="--start:470.1px;--end:-460.1px;animation-delay:-5.12s"/>
+    <line class="star-mid" x1="60.4" y1="247.0" x2="71.9" y2="247.0" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.59" style="--start:851.1px;--end:-71.9px;animation-delay:-5.17s"/>
+    <line class="star-mid" x1="72.9" y1="171.8" x2="84.1" y2="171.8" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.62" style="--start:838.4px;--end:-84.1px;animation-delay:-3.94s"/>
+    <line class="star-mid" x1="635.7" y1="270.0" x2="648.1" y2="270.0" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.59" style="--start:276.8px;--end:-648.1px;animation-delay:-1.43s"/>
+    <line class="star-mid" x1="825.8" y1="138.2" x2="843.3" y2="138.2" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.64" style="--start:91.7px;--end:-843.3px;animation-delay:-0.06s"/>
+    <line class="star-mid" x1="235.4" y1="32.2" x2="247.9" y2="32.2" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.69" style="--start:677.1px;--end:-247.9px;animation-delay:-5.60s"/>
+    <line class="star-mid" x1="740.3" y1="114.0" x2="752.4" y2="114.0" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.63" style="--start:171.8px;--end:-752.4px;animation-delay:-4.22s"/>
+    <line class="star-mid" x1="824.7" y1="196.3" x2="839.6" y2="196.3" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.69" style="--start:90.2px;--end:-839.6px;animation-delay:-0.62s"/>
+    <line class="star-mid" x1="491.4" y1="43.9" x2="503.2" y2="43.9" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.63" style="--start:420.3px;--end:-503.2px;animation-delay:-1.63s"/>
+    <line class="star-mid" x1="233.5" y1="68.2" x2="248.9" y2="68.2" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.70" style="--start:681.9px;--end:-248.9px;animation-delay:-2.93s"/>
+    <line class="star-mid" x1="245.1" y1="37.5" x2="259.1" y2="37.5" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.67" style="--start:668.8px;--end:-259.1px;animation-delay:-0.02s"/>
+    <line class="star-mid" x1="625.2" y1="56.6" x2="639.2" y2="56.6" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.52" style="--start:288.9px;--end:-639.2px;animation-delay:-3.37s"/>
+    <line class="star-mid" x1="514.4" y1="162.6" x2="531.3" y2="162.6" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.53" style="--start:402.4px;--end:-531.3px;animation-delay:-0.89s"/>
+    <line class="star-mid" x1="857.9" y1="112.6" x2="875.5" y2="112.6" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.58" style="--start:59.6px;--end:-875.5px;animation-delay:-0.24s"/>
+    <line class="star-mid" x1="496.4" y1="196.1" x2="509.8" y2="196.1" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.71" style="--start:417.1px;--end:-509.8px;animation-delay:-5.25s"/>
+    <line class="star-mid" x1="144.2" y1="267.5" x2="156.9" y2="267.5" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.54" style="--start:768.5px;--end:-156.9px;animation-delay:-4.80s"/>
+    <line class="star-mid" x1="293.6" y1="18.8" x2="309.8" y2="18.8" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.68" style="--start:622.6px;--end:-309.8px;animation-delay:-5.58s"/>
+    <line class="star-mid" x1="95.5" y1="85.6" x2="112.0" y2="85.6" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.69" style="--start:821.0px;--end:-112.0px;animation-delay:-5.23s"/>
+    <line class="star-mid" x1="308.6" y1="67.1" x2="326.0" y2="67.1" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.69" style="--start:608.8px;--end:-326.0px;animation-delay:-4.92s"/>
+    <line class="star-mid" x1="291.4" y1="18.5" x2="303.7" y2="18.5" stroke="#bcd6ff" stroke-width="1.1" stroke-opacity="0.71" style="--start:621.0px;--end:-303.7px;animation-delay:-5.19s"/>
+    <line class="star-mid" x1="601.7" y1="108.9" x2="616.2" y2="108.9" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.57" style="--start:312.9px;--end:-616.2px;animation-delay:-5.06s"/>
+    <line class="star-mid" x1="157.5" y1="43.8" x2="175.3" y2="43.8" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.56" style="--start:760.3px;--end:-175.3px;animation-delay:-5.78s"/>
+    <line class="star-mid" x1="697.2" y1="176.7" x2="710.7" y2="176.7" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.72" style="--start:216.2px;--end:-710.7px;animation-delay:-2.62s"/>
+    <line class="star-mid" x1="225.4" y1="118.3" x2="240.5" y2="118.3" stroke="#d6e4ff" stroke-width="1.1" stroke-opacity="0.50" style="--start:689.6px;--end:-240.5px;animation-delay:-4.25s"/>
+    <!-- fast -->
+    <line class="star-fast" x1="584.0" y1="112.5" x2="604.8" y2="112.5" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.83" style="--start:336.9px;--end:-604.8px;animation-delay:-0.99s"/>
+    <line class="star-fast" x1="271.1" y1="210.7" x2="294.7" y2="210.7" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.85" style="--start:652.5px;--end:-294.7px;animation-delay:-1.23s"/>
+    <line class="star-fast" x1="583.6" y1="165.0" x2="605.9" y2="165.0" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.94" style="--start:338.7px;--end:-605.9px;animation-delay:-1.14s"/>
+    <line class="star-fast" x1="480.2" y1="181.9" x2="503.8" y2="181.9" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.82" style="--start:443.4px;--end:-503.8px;animation-delay:-0.00s"/>
+    <line class="star-fast" x1="281.2" y1="228.9" x2="308.5" y2="228.9" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.92" style="--start:646.0px;--end:-308.5px;animation-delay:-1.33s"/>
+    <line class="star-fast" x1="639.2" y1="231.1" x2="670.7" y2="231.1" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.82" style="--start:292.3px;--end:-670.7px;animation-delay:-1.98s"/>
+    <line class="star-fast" x1="40.6" y1="123.2" x2="62.4" y2="123.2" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.90" style="--start:881.2px;--end:-62.4px;animation-delay:-2.95s"/>
+    <line class="star-fast" x1="500.5" y1="137.7" x2="531.1" y2="137.7" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.85" style="--start:430.2px;--end:-531.1px;animation-delay:-2.16s"/>
+    <line class="star-fast" x1="190.5" y1="118.5" x2="219.9" y2="118.5" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.92" style="--start:738.8px;--end:-219.9px;animation-delay:-2.41s"/>
+    <line class="star-fast" x1="861.4" y1="240.4" x2="889.4" y2="240.4" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.99" style="--start:66.6px;--end:-889.4px;animation-delay:-1.79s"/>
+    <line class="star-fast" x1="439.8" y1="181.1" x2="468.5" y2="181.1" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.89" style="--start:488.8px;--end:-468.5px;animation-delay:-2.49s"/>
+    <line class="star-fast" x1="226.6" y1="217.2" x2="252.3" y2="217.2" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.91" style="--start:699.1px;--end:-252.3px;animation-delay:-0.74s"/>
+    <line class="star-fast" x1="67.9" y1="185.0" x2="91.2" y2="185.0" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.82" style="--start:855.4px;--end:-91.2px;animation-delay:-0.86s"/>
+    <line class="star-fast" x1="56.0" y1="109.3" x2="84.5" y2="109.3" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.89" style="--start:872.5px;--end:-84.5px;animation-delay:-1.22s"/>
+    <line class="star-fast" x1="774.8" y1="14.9" x2="795.0" y2="14.9" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.87" style="--start:145.5px;--end:-795.0px;animation-delay:-1.73s"/>
+    <line class="star-fast" x1="475.7" y1="15.5" x2="504.7" y2="15.5" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.81" style="--start:453.3px;--end:-504.7px;animation-delay:-1.81s"/>
+    <line class="star-fast" x1="732.3" y1="229.3" x2="761.0" y2="229.3" stroke="#ffffff" stroke-width="1.5" stroke-opacity="1.00" style="--start:196.3px;--end:-761.0px;animation-delay:-2.76s"/>
+    <line class="star-fast" x1="405.5" y1="235.9" x2="427.2" y2="235.9" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.84" style="--start:516.1px;--end:-427.2px;animation-delay:-0.15s"/>
+    <line class="star-fast" x1="770.5" y1="137.5" x2="794.6" y2="137.5" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.99" style="--start:153.5px;--end:-794.6px;animation-delay:-0.83s"/>
+    <line class="star-fast" x1="60.2" y1="220.5" x2="82.9" y2="220.5" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.76" style="--start:862.5px;--end:-82.9px;animation-delay:-2.87s"/>
+    <line class="star-fast" x1="100.0" y1="111.2" x2="125.7" y2="111.2" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.87" style="--start:825.7px;--end:-125.7px;animation-delay:-2.84s"/>
+    <line class="star-fast" x1="533.2" y1="223.7" x2="555.2" y2="223.7" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.78" style="--start:388.9px;--end:-555.2px;animation-delay:-2.24s"/>
+    <line class="star-fast" x1="326.2" y1="10.8" x2="357.1" y2="10.8" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.80" style="--start:604.7px;--end:-357.1px;animation-delay:-2.82s"/>
+    <line class="star-fast" x1="492.6" y1="120.4" x2="522.2" y2="120.4" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.88" style="--start:436.9px;--end:-522.2px;animation-delay:-0.12s"/>
+    <line class="star-fast" x1="844.3" y1="220.3" x2="865.5" y2="220.3" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.96" style="--start:77.0px;--end:-865.5px;animation-delay:-1.91s"/>
+    <line class="star-fast" x1="841.1" y1="132.2" x2="869.9" y2="132.2" stroke="#bfefff" stroke-width="1.5" stroke-opacity="0.95" style="--start:87.7px;--end:-869.9px;animation-delay:-0.81s"/>
+    <line class="star-fast" x1="515.5" y1="140.3" x2="545.4" y2="140.3" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.81" style="--start:414.4px;--end:-545.4px;animation-delay:-0.97s"/>
+    <line class="star-fast" x1="25.1" y1="13.1" x2="49.7" y2="13.1" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.80" style="--start:899.4px;--end:-49.7px;animation-delay:-2.55s"/>
+    <line class="star-fast" x1="245.2" y1="109.9" x2="268.3" y2="109.9" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.97" style="--start:677.9px;--end:-268.3px;animation-delay:-1.79s"/>
+    <line class="star-fast" x1="211.8" y1="154.6" x2="234.1" y2="154.6" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.89" style="--start:710.5px;--end:-234.1px;animation-delay:-1.22s"/>
+    </g>
+
+    <g id="planet">
+      <g transform="translate(790 68) rotate(-18)">
+        <path d="M -72 0 A 72 17 0 0 1 72 0" fill="none" stroke="#9d8fd6" stroke-width="2" stroke-opacity="0.55"/>
+      </g>
+      <circle cx="790" cy="68" r="38" fill="url(#planetFill)"/>
+      <path d="M 764 48 A 34 34 0 0 1 808 42" fill="none" stroke="#8b78c9" stroke-width="1.2" stroke-opacity="0.35"/>
+      <g transform="translate(790 68) rotate(-18)">
+        <path d="M -72 0 A 72 17 0 0 0 72 0" fill="none" stroke="#b7a9ee" stroke-width="2.2" stroke-opacity="0.8"/>
+      </g>
+    </g>
+
+    <g id="terminal" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+      <text class="term line-1" x="32" y="44">$ whoami  → himanshu</text>
+      <text class="term line-2" x="32" y="68">$ ./launch --backend --cloud</text>
+      <text class="term line-3" x="32" y="92">[ OK ] all containers aboard</text>
+      <rect class="term-cursor" x="292" y="80" width="8" height="14" fill="#4ade80"/>
+    </g>
+
+    <g class="ship" id="freighter">
+      <ellipse cx="220" cy="187" rx="58" ry="34" fill="url(#thrusterGlow)"/>
+      <g class="flame">
+        <path d="M 238 177 L 186 187 L 238 197 Z" fill="#22d3ee" fill-opacity="0.55"/>
+        <path d="M 238 181 L 202 187 L 238 193 Z" fill="#67e8f9" fill-opacity="0.9"/>
+        <path d="M 238 184 L 216 187 L 238 190 Z" fill="#ecfeff"/>
+      </g>
+      <rect x="236" y="176" width="18" height="22" rx="3" fill="#3d4659" stroke="#8894a8" stroke-width="1"/>
+      <line x1="241" y1="180" x2="241" y2="194" stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.7"/>
+
+      <path d="M 254 172 L 286 160 L 592 160 L 626 178 L 626 200 L 594 212 L 276 212 L 250 196 Z" fill="url(#hullFill)" stroke="#b8c2d4" stroke-width="1.4"/>
+      <path d="M 262 198 L 600 198 L 594 212 L 276 212 Z" fill="#384153" fill-opacity="0.75"/>
+      <line x1="270" y1="186" x2="616" y2="186" stroke="#c4cede" stroke-width="1" stroke-opacity="0.35"/>
+      <rect x="286" y="160" width="306" height="5" rx="2" fill="#c4cede" fill-opacity="0.45"/>
+      <circle cx="280" cy="202" r="2.2" fill="#fbbf24"/>
+      <circle cx="312" cy="202" r="2.2" fill="#fbbf24" fill-opacity="0.7"/>
+      <circle cx="604" cy="199" r="2.2" fill="#fbbf24"/>
+
+      <g id="containers">
+        <rect x="295" y="126" width="66" height="34" rx="3" fill="#2a6fdb" stroke="#8ab8ff" stroke-width="1"/>
+        <line x1="302" y1="132" x2="302" y2="154" stroke="#ffffff" stroke-opacity="0.25"/>
+        <line x1="354" y1="132" x2="354" y2="154" stroke="#ffffff" stroke-opacity="0.25"/>
+        <text class="box-label" x="328" y="147">api</text>
+
+        <rect x="369" y="126" width="66" height="34" rx="3" fill="#c0392b" stroke="#f1948a" stroke-width="1"/>
+        <line x1="376" y1="132" x2="376" y2="154" stroke="#ffffff" stroke-opacity="0.25"/>
+        <line x1="428" y1="132" x2="428" y2="154" stroke="#ffffff" stroke-opacity="0.25"/>
+        <text class="box-label" x="402" y="147">redis</text>
+
+        <rect x="443" y="126" width="66" height="34" rx="3" fill="#1f8a70" stroke="#76d7c4" stroke-width="1"/>
+        <line x1="450" y1="132" x2="450" y2="154" stroke="#ffffff" stroke-opacity="0.25"/>
+        <line x1="502" y1="132" x2="502" y2="154" stroke="#ffffff" stroke-opacity="0.25"/>
+        <text class="box-label" x="476" y="147">db</text>
+
+        <rect x="517" y="126" width="66" height="34" rx="3" fill="#b9770e" stroke="#f0b27a" stroke-width="1"/>
+        <line x1="524" y1="132" x2="524" y2="154" stroke="#ffffff" stroke-opacity="0.25"/>
+        <line x1="576" y1="132" x2="576" y2="154" stroke="#ffffff" stroke-opacity="0.25"/>
+        <text class="box-label" x="550" y="147">worker</text>
+      </g>
+
+      <path d="M 585 160 L 608 138 L 645 138 L 668 162 L 668 196 L 585 196 Z" fill="url(#cockpitFill)" stroke="#c4cede" stroke-width="1.4"/>
+      <path d="M 610 145 L 642 145 L 658 162 L 610 162 Z" fill="#4ade80" stroke="#bbf7d0" stroke-width="1"/>
+      <path d="M 613 148 L 638 148 L 646 156 L 613 156 Z" fill="#86efac" fill-opacity="0.55"/>
+      <line x1="626" y1="145" x2="626" y2="162" stroke="#14532d" stroke-width="1.5" stroke-opacity="0.55"/>
+      <line x1="585" y1="176" x2="668" y2="176" stroke="#384153" stroke-width="1.4" stroke-opacity="0.7"/>
+    </g>
+
+    <text class="tagline" x="450" y="270" text-anchor="middle">I break things. Then I learn how they work.</text>
+  </g>
+  <rect x="1" y="1" width="898" height="298" rx="17" fill="none" stroke="#2a3250" stroke-width="2"/>
+</svg>
