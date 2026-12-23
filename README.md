@@ -19,10 +19,9 @@ Into backend development, Linux systems, system design, and cloud.
 I break things. Then I learn how they work.
 
 himanshu@workstation:~$ ls ~/projects
-E-SHELL
+LIE
 Inventory-Management
-Task-Tracker
-Portfolio
+
 
 himanshu@workstation:~$ fastfetch --config profile
        .--.           himanshu@workstation
@@ -30,8 +29,8 @@ himanshu@workstation:~$ fastfetch --config profile
       |:_/ |          OS: GNU/Linux
      //   \ \         Role: CS student · SAP consultant
     (|     | )        Focus: backend · Linux · systems
-   /'\_   _/`\        Projects: 4
-   \___)=(___/        Status: always learning
+   /'\_   _/`\      
+   \___)=(___/        Skill: FAFO
 
 himanshu@workstation:~$ cat ~/currently-learning
 ABAP
