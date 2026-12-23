@@ -27,36 +27,6 @@
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,js,nodejs,express,react,postgres,redis,prisma,docker,nginx,aws,githubactions,vercel&perline=8&theme=dark" alt="Linux, Ubuntu, Bash, Git, JavaScript, Node.js, Express, React, PostgreSQL, Redis, Prisma, Docker, Nginx, AWS, GitHub Actions, Vercel" />
 </p>
 
-## `$ systemctl status lie.service`
-
-```bash
-● lie.service - Learning Intelligence Engine
-     Active: active (running) — built solo
-     Source: github.com/Whymanshu-exe/LIE
-       Live: lie.hiimanshu.me
-```
-
-Full-stack learning platform with Google sign-in, role-based access, classrooms and quizzes, plus APEX: learning-material ingestion and AI-generated quiz decks processed in the background by a Redis/BullMQ worker.
-
-```mermaid
-flowchart LR
-    U[User] --> FE["React / Vite<br/>Vercel"]
-    FE --> NG["Nginx<br/>EC2"]
-    NG --> API["Express 5 API"]
-    API --> PG[(PostgreSQL)]
-    API -->|enqueue| R[(Redis/BullMQ)]
-    R --> W[Worker]
-    W --> PG
-```
-
-```mermaid
-flowchart LR
-    P["git push"] --> GA["GitHub Actions"]
-    GA --> IMG["GHCR image<br/>latest + sha"]
-    C["EC2 cron · every 2 min"] -->|check digest| IMG
-    IMG -->|pull on change| DEP["prisma migrate deploy<br/>docker compose up -d"]
-```
-
 ## `$ ls ~/projects`
 
 | Project | About | Stack | Repo |
