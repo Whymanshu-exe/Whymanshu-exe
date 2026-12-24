@@ -19,6 +19,7 @@
     (|     | )        Role: CS student · SAP consultant
    /'\_   _/`\        Focus: backend · systems · cloud
    \___)=(___/        Skill: FAFO
+                      80+ WPM btw 
 ```
 
 ## `$ ls /usr/bin`
