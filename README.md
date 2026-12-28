@@ -1,4 +1,4 @@
-<h1 align="center">himanshu@workstation</h1>
+<h1 align="center">himanshu @Linux_nerd</h1>
 
 <p align="center">
   <img src="assets/space.svg" alt="Imperial Star Destroyer cruising through deep space past a ringed planet" width="900" />
@@ -19,6 +19,7 @@
     (|     | )        Role: CS student · SAP consultant
    /'\_   _/`\        Focus: backend · systems · cloud
    \___)=(___/        Skill: FAFO
+                      80+ WPM btw 
 ```
 
 ## `$ ls /usr/bin`
