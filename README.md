@@ -1,7 +1,7 @@
 <h1 align="center">himanshu@workstation</h1>
 
 <p align="center">
-  <img src="assets/space.svg" alt="Cargo freighter carrying api, redis, db and worker containers through deep space" width="900" />
+  <img src="assets/space.svg" alt="Imperial Star Destroyer cruising through deep space past a ringed planet" width="900" />
 </p>
 
 <p align="center">
