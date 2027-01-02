@@ -25,7 +25,7 @@
 ## `$ ls /usr/bin`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,js,nodejs,express,react,postgres,redis,prisma,docker,nginx,aws,githubactions,vercel&perline=8&theme=dark" alt="Linux, Ubuntu, Bash, Git, JavaScript, Node.js, Express, React, PostgreSQL, Redis, Prisma, Docker, Nginx, AWS, GitHub Actions, Vercel" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,js,nodejs,express,postgres,redis,prisma,docker,nginx,aws,githubactions,vercel&perline=8&theme=dark" alt="Linux, Ubuntu, Bash, Git, JavaScript, Node.js, Express, PostgreSQL, Redis, Prisma, Docker, Nginx, AWS, GitHub Actions, Vercel" />
 </p>
 
 ## `$ ls ~/projects`
@@ -33,6 +33,7 @@
 | Project | About | Stack | Repo |
 | --- | --- | --- | --- |
 | [LIE](https://github.com/Whymanshu-exe/LIE) | Learning Intelligence Engine — full-stack learning platform with classrooms, quizzes and APEX personalized learning | Express 5, React/Vite, Prisma, PostgreSQL, Redis/BullMQ, Docker, GHCR, EC2 | [github.com/Whymanshu-exe/LIE](https://github.com/Whymanshu-exe/LIE) · [lie.hiimanshu.me](https://lie.hiimanshu.me) |
+| [No-Ping](https://github.com/Whymanshu-exe/No-Ping) | Serverless event-driven notification system with a console for creating and tracking notification lifecycles | Java 21, Spring Boot, React/Vite, DynamoDB, SNS, SQS, Lambda, SES | [github.com/Whymanshu-exe/No-Ping](https://github.com/Whymanshu-exe/No-Ping) |
 | [Inventory-Management](https://github.com/Whymanshu-exe/INVENTORY_MANAGEMENT) | ABAP RAP backend project for inventory management, built from database table to Fiori Elements preview | ABAP RAP, CDS View Entities, OData V4, Fiori Elements | [github.com/Whymanshu-exe/INVENTORY_MANAGEMENT](https://github.com/Whymanshu-exe/INVENTORY_MANAGEMENT) |
 
 ## `$ tail -f ~/currently-learning.log`
