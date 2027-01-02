@@ -12,7 +12,7 @@
 </p>
 
 ```bash
-       .--.           himanshu@workstation
+       .--.           himanshu
       |o_o |          --------------------
       |:_/ |          OS: Ubuntu GNU/Linux
      //   \ \         WM: Hyprland
